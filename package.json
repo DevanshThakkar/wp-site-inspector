@@ -1,0 +1,14 @@
+{
+  "name": "wp-site-inspector",
+  "version": "1.0.0",
+  "description": "Chrome extension: see how a site is built (WordPress, theme, builder, plugins, cache) plus SEO basics and security headers.",
+  "scripts": {
+    "test": "node test/detect.test.js"
+  },
+  "author": "Devansh Thakkar",
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  },
+  "private": true
+}
